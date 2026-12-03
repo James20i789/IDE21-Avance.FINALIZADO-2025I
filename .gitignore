@@ -1,0 +1,7 @@
+/build/
+/dist/
+/nbproject/private/
+/datos-ide21/
+/venta.txt
+*.class
+*.log
